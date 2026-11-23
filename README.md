@@ -62,7 +62,7 @@ From commercial work on CRM and enterprise systems (source code under NDA):
 
 | | |
 |---|---|
-| **Core** | Java 17, Spring Boot, Spring Security, Spring Data JPA, Hibernate |
+| **Core** | Java 17/21, Spring Boot, Spring Security, Spring Data JPA, Hibernate |
 | **Data** | PostgreSQL, MySQL, Redis, Liquibase |
 | **Messaging** | Kafka, RabbitMQ, JMS |
 | **Infrastructure** | Docker, GitHub Actions, Linux, Git |
