@@ -31,6 +31,20 @@ Currently focused on distributed systems design, service decomposition and relia
 
 ---
 
+## Hackathons
+
+**Ostrovok! Hackathon 2026** · Oct 2026 · track *"One step to the perfect hotel"*  
+Solo participant (team ChevTeam) — designed and built the whole project, kept developing it after the event.
+
+[OneStep](https://github.com/EvgenEng/chevteam) — describe a trip in your own words, get 3–5 hotels with reasons, not 100.
+
+- Modular monolith on Spring Boot 3.4 / Java 21 (Spring Modulith, boundaries enforced by tests)
+- PostGIS geo-search, Redis cache, Kafka transactional outbox, idempotent booking without overbooking
+- Hotel facts computed from open data (OpenStreetMap, NASA SRTM): distance to the sea, stairs, road noise
+- LLM intent parsing (GigaChat / YandexGPT) with circuit breaker and rule-based fallback
+
+---
+
 ## Impact
 
 From commercial work on CRM and enterprise systems (source code under NDA):
