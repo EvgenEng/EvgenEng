@@ -13,21 +13,17 @@
 
 Backend developer with 5+ years of engineering experience, building and evolving production-grade CRM and enterprise systems. I design scalable, fault-tolerant backend services and work with real business processes, third-party integrations and production workloads.
 
-Currently focused on distributed systems design, service decomposition and reliability under load.
+Currently focused on distributed systems design, service decomposition and reliability under load, including a Kafka transactional outbox, geo-search with PostGIS and a Go service with metrics and JWT auth.
+
+Java is my main language; recently I've been learning Go by porting and building real services.
 
 ---
 
 ## Selected projects
 
-**[subtitle-pinyin-converter](https://github.com/EvgenEng/subtitle-pinyin-converter)** — Spring Boot service that converts Chinese SRT subtitles to Pinyin with optional Russian translation. Batch and async processing, Caffeine caching, retry with backoff and graceful fallback when the external translation API is unavailable. *Java 17, Spring Boot 3, WebClient, Docker.*
+**[ewm-go](https://github.com/EvgenEng/ewm-go)** — Explore With Me, rewritten from Java/Spring to Go: two services, PostgreSQL with migrations, cursor pagination, JWT auth with role-based access, OpenAPI checked by tests, Prometheus metrics, CI/CD with releases to GHCR. *Go, net/http, pgx, Docker, GitHub Actions.*
 
-<!-- Замените два блока ниже на свои реальные проекты и раскомментируйте.
-     Формат: ссылка — что решает и какое неочевидное инженерное решение внутри, стек курсивом.
-
-**[project-name](https://github.com/EvgenEng/project-name)** — one sentence on what it does and the engineering decision inside. *Stack.*
-
-**[project-name](https://github.com/EvgenEng/project-name)** — one sentence on what it does and the engineering decision inside. *Stack.*
--->
+**[trainlog](https://github.com/EvgenEng/trainlog)** — CLI for logging workouts: free-form entries, statistics, records, CSV export, backup. *Go, SQLite.*
 
 ---
 
@@ -67,6 +63,7 @@ From commercial work on CRM and enterprise systems (source code under NDA):
 | **Messaging** | Kafka, RabbitMQ, JMS |
 | **Infrastructure** | Docker, GitHub Actions, Linux, Git |
 | **Testing** | JUnit 5, Mockito |
+| **Learning** | Go (net/http, pgx), OpenAPI, Prometheus |
 
 ---
 
