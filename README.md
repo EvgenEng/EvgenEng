@@ -23,7 +23,7 @@ Java is my main language; recently I've been learning Go by porting and building
 
 **[ewm-go](https://github.com/EvgenEng/ewm-go)** — Explore With Me, rewritten from Java/Spring to Go: two services, PostgreSQL with migrations, cursor pagination, JWT auth with role-based access, OpenAPI checked by tests, Prometheus metrics, CI/CD with releases to GHCR. *Go, net/http, pgx, Docker, GitHub Actions.*
 
-**[trainlog](https://github.com/EvgenEng/trainlog)** — CLI for logging workouts: free-form entries, statistics, records, CSV export, backup. *Go, SQLite.*
+**trainlog — CLI workout log: free-form entries, statistics with streaks and trends, records, weekly goals, rest timer, recovery-day hints, CSV export. Cross-platform binaries via GoReleaser. Go, SQLite, cobra.
 
 ---
 
